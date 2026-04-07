@@ -1,0 +1,26 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+html,body{
+
+    height: 100%;
+    width: 100%;
+}
+#being{
+    height: 600px;
+    width: 600px;
+    background-color: yellow;
+    font-size: 40px;
+}
+h1{
+    font-size: 2em;
+}
+h4{
+    font-size: 1.5em;
+}
+p{
+    font-size: 1em;
+}
